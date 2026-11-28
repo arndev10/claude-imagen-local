@@ -72,6 +72,6 @@ Sea cual sea la herramienta: **revisa el texto letra por letra antes de publicar
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (GPL-3.0).
 - [SDXL-Lightning](https://huggingface.co/ByteDance/SDXL-Lightning), de ByteDance (OpenRAIL++).
 
-Hecho por **Arnold Torres**, ingeniero industrial y PMP, en [ARNAI LAB](https://www.arnailab.com/?utm_source=github&utm_campaign=imagen-local): implementamos IA en negocios. El video de la prueba, ChatGPT vs Gemini vs Claude con el mismo pedido, está en el canal de YouTube de ARNAI LAB.
+Hecho por **Arnold Torres**, ingeniero industrial y PMP, en [ARNAI LAB](https://www.arnailab.com/?utm_source=github&utm_campaign=imagen-local): implementamos IA en negocios. El video de la prueba, ChatGPT vs Gemini vs Claude con el mismo pedido: [Claude no sabe hacer imágenes. Le di ComfyUI.](https://youtu.be/lwv_-vtEYFk)
 
 Licencia MIT.
